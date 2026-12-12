@@ -1,16 +1,26 @@
-# React + Vite
+# Smart CBC Analyzer 
+Smart CBC Analyzer is a web-based medical application designed to analyze Complete Blood Count (CBC) test results and support anemia screening using Machine Learning.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### Frontend Technology
+- React.js
+- JavaScript
+- CSS
+- React Router
+- Recharts
+- Lucide React
 
-Currently, two official plugins are available:
+### Main Features
+- User Login Interface
+- Interactive Dashboard
+- Patient Information Management
+- CBC Test Data Entry
+- Analysis Results Visualization
+- Patient History and Reports
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Project Goal
+To provide a simple and user-friendly platform that helps visualize CBC parameters and supports preliminary anemia screening.
 
-## React Compiler
+**Note:** This system is designed for screening and clinical decision support, not as a replacement for professional medical diagnosis.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Project Status
+Frontend Development – React.js
