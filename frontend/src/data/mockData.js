@@ -1,4 +1,9 @@
-// Demo patient records
+/*
+  Demo Data
+  Used for frontend testing and UI preview only.
+  No real patient records or ML predictions.
+*/
+
 export const initialAnalyses = [
   {
     id: "CBC-1004",
@@ -7,6 +12,8 @@ export const initialAnalyses = [
     age: 28,
     sex: "Female",
     date: "2026-12-10",
+
+    // CBC parameters
     hgb: 10.4,
     rbc: 4.1,
     hct: 33,
@@ -16,9 +23,26 @@ export const initialAnalyses = [
     rdw: 15.8,
     wbc: 6.2,
     plt: 280,
-    status: "Needs review",
+    mpv: 9.6,
+    pct: 0.30,
+
+    // Differential count
+    neutrophils: 60,
+    lymphocytes: 30,
+    monocytes: 6,
+    eosinophils: 3,
+    basophils: 1,
+
+    // Medical history
+    historyAnemia: "No",
+    familyHistory: "No",
+    substanceUse: "No",
+
+    // Demo status - no model connected
+    status: "Demo only",
     classification: "Not analyzed by a connected model",
-    confidence: null
+    confidence: null,
+    isDemo: true
   },
   {
     id: "CBC-1003",
@@ -27,6 +51,8 @@ export const initialAnalyses = [
     age: 35,
     sex: "Male",
     date: "2026-12-09",
+
+    // CBC parameters
     hgb: 14.1,
     rbc: 4.8,
     hct: 43,
@@ -36,13 +62,34 @@ export const initialAnalyses = [
     rdw: 13.1,
     wbc: 7.0,
     plt: 245,
+    mpv: 10.2,
+    pct: 0.25,
+
+    // Differential count
+    neutrophils: 58,
+    lymphocytes: 32,
+    monocytes: 6,
+    eosinophils: 3,
+    basophils: 1,
+
+    // Medical history
+    historyAnemia: "No",
+    familyHistory: "No",
+    substanceUse: "No",
+
+    // Demo status - no model connected
     status: "Demo only",
     classification: "Not analyzed by a connected model",
-    confidence: null
+    confidence: null,
+    isDemo: true
   }
 ];
 
-// Illustrative chart values, not real clinical results
+/*
+  Illustrative chart values only.
+  They are not real clinical measurements.
+*/
+
 export const chartData = [
   { day: "Mon", iron: 8, b12: 3, normal: 12 },
   { day: "Tue", iron: 10, b12: 4, normal: 14 },
